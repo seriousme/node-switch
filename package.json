@@ -20,23 +20,23 @@
 		"cookie": ">= 0.7.0"
 	},
 	"dependencies": {
-		"@aws-sdk/client-sns": "^3.1171.0",
-		"aedes": "^1.2.0",
+		"@aws-sdk/client-sns": "^3.1189.0",
+		"aedes": "^2.1.0",
 		"aedes-persistence-level": "^9.2.0",
 		"await-spawn": "^4.0.2",
 		"debug": "^4.4.3",
 		"express": "^5.3.0",
 		"level": "^10.0.0",
-		"mqtt": "^5.16.1",
+		"mqtt": "^5.17.0",
 		"suncalc": "^2.1.4",
-		"ws": "^8.23.0"
+		"ws": "^8.23.2"
 	},
 	"license": "MIT",
 	"engines": {
 		"node": ">=18"
 	},
 	"devDependencies": {
-		"@biomejs/biome": "^2.6.8"
+		"@biomejs/biome": "^2.6.11"
 	},
 	"allowScripts": {
 		"classic-level@3.0.0": true
